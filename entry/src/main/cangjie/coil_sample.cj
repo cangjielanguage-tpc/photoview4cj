@@ -1,7 +1,3 @@
-/*
- * Copyright (c) Huawei Technologies Co., Ltd. 2024-2024. All rights reserved.
- */
-
 package ohos_app_cangjie_entry
 
 import ohos.state_macro_manage.*
@@ -39,7 +35,6 @@ public class CoilSample {
     }
 
     public func getData(): PhotoViewModel {
-        data.initMatrix()
         return data.setImageURI(
             "https://contentcenter-drcn.dbankcdn.cn/pub_1/DevEcoSpace_1_900_9/56/v3/8MdhfSsCSMKj4sA6okUWrg/5uBx56tLTUO3RYQl-E5JiQ.jpg"
         )
