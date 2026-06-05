@@ -358,7 +358,10 @@ public class PhotoView {
                         }
                     }
                 } else {
-                    return
+                    Image(@r(app.media.fail))
+                        .width(100.percent)
+                        .height(100.percent)
+                        .objectFit(model.imageFit)
                 }
             }
                 .gesture(
@@ -953,7 +956,10 @@ public class PhotoView {
                         }
                     }
                 } else {
-                    return
+                    Image(@r(app.media.fail))
+                        .width(100.percent)
+                        .height(100.percent)
+                        .objectFit(model.imageFit)
                 }
             }
                 .gestureInterop(
