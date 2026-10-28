@@ -1,7 +1,3 @@
-/*
- * Copyright (c) Huawei Technologies Co., Ltd. 2024-2024. All rights reserved.
- */
-
 package ohos_app_cangjie_entry
 
 import ohos.state_macro_manage.*
@@ -22,7 +18,6 @@ public class TransitionSampleTo {
     }
 
     public func getData(): PhotoViewModel {
-        data.initMatrix()
         return data.setImageResource(@r(app.media.wallpaper))
     }
 }

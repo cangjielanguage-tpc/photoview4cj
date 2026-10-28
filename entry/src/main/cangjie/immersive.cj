@@ -1,7 +1,3 @@
-/*
- * Copyright (c) Huawei Technologies Co., Ltd. 2024-2024. All rights reserved.
- */
-
 package ohos_app_cangjie_entry
 
 import ohos.state_macro_manage.*
@@ -39,7 +35,6 @@ public class Immersive {
     }
 
     public func getData(): PhotoViewModel {
-        data.initMatrix()
         return data.setImageURI("https://youjia-image.cdn.bcebos.com/yiche/b60f905d94743358bc041671edbb67a1.jpg")
     }
 }
