@@ -1,6 +1,6 @@
 {
   "name": "@cangjie-tpc/photoView",
-  "version": "1.0.3",
+  "version": "2.0.1",
   "description": "photoview 是一个图片缩放浏览组件，图片支持缩放，平移，旋转",
   "main": "Index.ets",
   "author": "cangjie-tpc",

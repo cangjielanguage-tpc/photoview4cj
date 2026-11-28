@@ -1,3 +1,7 @@
+## 2.0.1
+
+- 修改 cjpm.toml target 链接选项
+
 ## 1.0.4
 
 - 适配 cangjie support plugin 6.1.1.280
